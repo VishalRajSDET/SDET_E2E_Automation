@@ -1,0 +1,7 @@
+<suite name="CucumberSuite" parallel="tests" thread-count="${threadCount}">
+    <test name="CucumberTests">
+        <classes>
+            <class name="com.tests.runners.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>
